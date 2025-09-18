@@ -1,0 +1,11 @@
+@import "tailwindcss";
+/* #071d3f */
+
+.text-outline {
+  color: transparent;                /* makes text transparent */
+  -webkit-text-stroke: 2px #555;     /* stroke width and color */
+}
+
+/* html {
+  scroll-behavior: smooth;
+} */
